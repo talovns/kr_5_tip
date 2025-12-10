@@ -7,7 +7,7 @@
 ## Установка и запуск
 
 ```bash
-git clone https://github.com/USERNAME/nickname-generator-api.git
+git clone https://github.com/talovns/kr_5_tip.git
 cd nickname-generator-api
 
 npm install
