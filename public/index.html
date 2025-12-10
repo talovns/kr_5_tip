@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Генератор никнеймов</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <h1>Генератор никнеймов</h1>
+
+    <section class="form-section">
+        <label>
+            <div>
+                Длина никнейма:
+                <p><span class="small">(Введите длину от 3 до 20)</span></p>
+            </div>
+
+            <input id="length" type="number" min="3" max="20" value="10" />
+        </label>
+
+        <button id="generateBtn">Сгенерировать</button>
+    </section>
+
+    <section class="result-section">
+        <h2>Результат:</h2>
+        <div id="result">Пока ничего нет</div>
+    </section>
+
+    <section class="info-section">
+        <h3>ДОСТУПНЫЕ ЗАПРОСЫ</h3>
+        <p>GET: <code>/api/nicknames/generate?length=10</code></p>
+        <p>POST: <code>/api/nicknames</code> с JSON <code>{ "length": 10 }</code></p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
