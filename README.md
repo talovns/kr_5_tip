@@ -7,9 +7,14 @@
 ## Установка и запуск
 
 ```bash
-git clone https://github.com/talovns/kr_5_tip.git
+
+# заходим в созданную вами папку проекта 
 cd nickname-generator-api
 
+# клонируем репозиторий
+git clone https://github.com/talovns/kr_5_tip.git
+
+# ставим npm
 npm install
 
 # режим разработки
